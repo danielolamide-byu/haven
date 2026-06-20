@@ -3,13 +3,13 @@
 Handcrafted Haven is a web application that serves as a platform for artisans and crafters to showcase and sell their handcrafted items. It connects creators with customers, promoting unique, handmade products.
 
 ![alt text](image.png)
-
+<!-- 
 ## Group Members
 
 - IFEANYI IFEGWU IBIAM
 - Onesmus Dzidzai Maenzanise
 - Figuelia Ya'Sin
-- Abimael Silva Tavares
+- Abimael Silva Tavares -->
 
 ## Technologies Used
 
